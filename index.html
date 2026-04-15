@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>7 Misterios de la Biblia que Pocos Pueden Explicar</title>
+  <meta name="description" content="Un ebook bíblico para personas que desean comprender temas que despiertan curiosidad, reflexión y discernimiento espiritual." />
+  <style>
+    :root {
+      --bg: #0f0c0a;
+      --panel: #17120f;
+      --panel-2: #211810;
+      --text: #f3eadc;
+      --muted: #d3c1a8;
+      --gold: #c89a44;
+      --gold-2: #f0c977;
+      --line: rgba(240, 201, 119, 0.16);
+      --shadow: 0 18px 60px rgba(0, 0, 0, 0.35);
+      --radius: 24px;
+      --max: 1120px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at top, rgba(200, 154, 68, 0.14), transparent 28%),
+        linear-gradient(180deg, #120e0b 0%, #0d0b09 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+
+    .container {
+      width: min(calc(100% - 32px), var(--max));
+      margin: 0 auto;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,0.03);
+      color: var(--gold-2);
+      padding: 10px 14px;
+      border-radius: 999px;
+      font-size: 14px;
+      letter-spacing: 0.02em;
+      backdrop-filter: blur(10px);
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 28px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 16px 24px;
+      border-radius: 16px;
+      font-weight: 700;
+      transition: transform 0.18s ease, opacity 0.18s ease, box-shadow 0.18s ease;
+      box-shadow: var(--shadow);
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      opacity: 0.96;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gold-2), var(--gold));
+      color: #251809;
+    }
+
+    .btn-secondary {
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,0.03);
+      color: var(--text);
+    }
+
+    .hero {
+      padding: 72px 0 38px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    h1, h2, h3 { margin: 0 0 16px; line-height: 1.1; }
+    h1 { font-size: clamp(2.2rem, 5vw, 4.5rem); letter-spacing: -0.03em; }
+    h2 { font-size: clamp(1.6rem, 2.5vw, 2.4rem); }
+    h3 { font-size: 1.15rem; }
+
+    .sub {
+      font-size: clamp(1.02rem, 1.7vw, 1.25rem);
+      color: var(--muted);
+      max-width: 760px;
+    }
+
+    .hero-points {
+      margin-top: 22px;
+      display: grid;
+      gap: 12px;
+    }
+
+    .point {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      color: var(--muted);
+    }
+
+    .point strong { color: var(--text); }
+
+    .cover-card {
+      position: relative;
+      background: linear-gradient(180deg, rgba(255,255,255,0.05), rgba(255,255,255,0.02));
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      padding: 18px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .cover-card::before {
+      content: "";
+      position: absolute;
+      inset: -20% auto auto -20%;
+      width: 220px;
+      height: 220px;
+      background: radial-gradient(circle, rgba(240,201,119,0.14), transparent 60%);
+      pointer-events: none;
+    }
+
+    .cover {
+      width: 100%;
+      aspect-ratio: 4 / 5.2;
+      object-fit: cover;
+      border-radius: 18px;
+      background: #2a2018;
+      border: 1px solid rgba(255,255,255,0.06);
+    }
+
+    .section {
+      padding: 34px 0;
+    }
+
+    .panel {
+      background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .card {
+      background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.015));
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 22px;
+    }
+
+    .card p, .panel p, .faq p, li {
+      color: var(--muted);
+    }
+
+    ul.clean {
+      list-style: none;
+      padding: 0;
+      margin: 16px 0 0;
+      display: grid;
+      gap: 12px;
+    }
+
+    ul.clean li {
+      position: relative;
+      padding-left: 28px;
+    }
+
+    ul.clean li::before {
+      content: "✦";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--gold-2);
+    }
+
+    .chapters {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-top: 18px;
+    }
+
+    .chapter {
+      background: rgba(255,255,255,0.02);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 18px;
+    }
+
+    .faq-wrap {
+      display: grid;
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .faq {
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 18px;
+      background: rgba(255,255,255,0.02);
+    }
+
+    .cta-panel {
+      text-align: center;
+      padding: 38px 24px;
+      background:
+        radial-gradient(circle at top, rgba(240,201,119,0.14), transparent 40%),
+        linear-gradient(180deg, #1b140f 0%, #130f0c 100%);
+    }
+
+    .footer {
+      padding: 28px 0 54px;
+      color: #b89e78;
+      font-size: 14px;
+      text-align: center;
+    }
+
+    .price {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 10px;
+      margin: 8px 0 12px;
+    }
+
+    .price strong {
+      font-size: clamp(2rem, 4vw, 3rem);
+      color: var(--gold-2);
+      line-height: 1;
+    }
+
+    .small {
+      color: #c9b18d;
+      font-size: 14px;
+    }
+
+    @media (max-width: 920px) {
+      .hero-grid,
+      .grid-3,
+      .chapters {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding-top: 44px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!--
+    EDITA SOLO ESTOS CAMPOS PARA PERSONALIZAR RÁPIDO:
+    1) HOTMART_LINK
+    2) BOOK_COVER
+    3) PRICE_TEXT
+  -->
+  <script>
+    const HOTMART_LINK = "https://go.hotmart.com/G105391986U";
+    const BOOK_COVER = "https://raw.githubusercontent.com/pauloxphp/ebook-biblia/refs/heads/main/capa%20espanhol2.png";
+    const PRICE_TEXT = "€8,33";
+  </script>
+
+  <div class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge">Ebook digital • Acceso inmediato</div>
+        <h1>7 Misterios de la Biblia que Pocos Pueden Explicar</h1>
+        <p class="sub">Descubre temas bíblicos que despiertan curiosidad, reflexión y preguntas profundas en un material claro, organizado y directo.</p>
+        <div class="hero-points">
+          <div class="point"><span>✦</span><div><strong>Lectura sencilla.</strong> <span>Contenido accesible para quien desea estudiar sin lenguaje complicado.</span></div></div>
+          <div class="point"><span>✦</span><div><strong>Temas de gran interés.</strong> <span>Apocalipsis, marca de la bestia, anticristo, ángeles caídos, vida después de la muerte y más.</span></div></div>
+          <div class="point"><span>✦</span><div><strong>Ideal para estudio personal.</strong> <span>Un material pensado para lectura individual, reflexión y profundización bíblica.</span></div></div>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary hotmart-link" href="#" target="_blank" rel="noopener noreferrer">Quiero acceder al ebook</a>
+          <a class="btn btn-secondary" href="#contenido">Ver lo que encontrarás</a>
+        </div>
+      </div>
+
+      <div class="cover-card">
+        <img class="cover" id="bookCover" alt="Portada del ebook" />
+      </div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container grid-3">
+      <div class="card">
+        <h3>Por qué este ebook puede ser para ti</h3>
+        <ul class="clean">
+          <li>Quieres entender mejor temas bíblicos que siempre generan preguntas.</li>
+          <li>Buscas un material directo, bien organizado y fácil de seguir.</li>
+          <li>Deseas profundizar tu fe con más claridad y reverencia.</li>
+          <li>Prefieres un contenido que puedas leer a tu ritmo.</li>
+        </ul>
+      </div>
+
+      <div class="card" id="contenido">
+        <h3>Lo que encontrarás</h3>
+        <div class="chapters">
+          <div class="chapter">Quiénes fueron los Nefilim</div>
+          <div class="chapter">Qué es la marca de la bestia</div>
+          <div class="chapter">Quién es el anticristo</div>
+          <div class="chapter">Qué sucede después de la muerte</div>
+          <div class="chapter">El tema de los ángeles caídos</div>
+          <div class="chapter">El verdadero significado del Apocalipsis</div>
+          <div class="chapter">Las señales del regreso de Jesús</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Para quién es este material</h3>
+        <p>Para cristianos, personas interesadas en las Escrituras y lectores que desean comprender mejor temas bíblicos que despiertan preguntas profundas.</p>
+        <div class="price">
+          <span class="small">Oferta actual</span>
+          <strong id="priceValue"></strong>
+        </div>
+        <a class="btn btn-primary hotmart-link" href="#" target="_blank" rel="noopener noreferrer">Quiero acceder al ebook</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container panel">
+      <h2>Preguntas frecuentes</h2>
+      <div class="faq-wrap">
+        <div class="faq">
+          <h3>¿Cómo recibo el ebook?</h3>
+          <p>Después de la compra, el acceso se libera en el entorno de la plataforma utilizada para la venta.</p>
+        </div>
+        <div class="faq">
+          <h3>¿El material es digital?</h3>
+          <p>Sí. Es un ebook digital pensado para acceso rápido y lectura desde móvil, tablet u ordenador.</p>
+        </div>
+        <div class="faq">
+          <h3>¿Sirve para estudio personal?</h3>
+          <p>Sí. El contenido fue organizado para lectura individual, reflexión y profundización.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container panel cta-panel">
+      <h2>Profundiza tu comprensión bíblica con más claridad</h2>
+      <p class="sub" style="margin: 0 auto;">Haz clic en el botón de abajo y accede ahora a tu ebook.</p>
+      <div class="btn-row" style="justify-content: center;">
+        <a class="btn btn-primary hotmart-link" href="#" target="_blank" rel="noopener noreferrer">Quiero acceder al ebook</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">Página independiente creada para divulgar el ebook.</div>
+  </footer>
+
+  <script>
+    document.title = "7 Misterios de la Biblia que Pocos Pueden Explicar";
+    document.querySelector('meta[name="description"]').setAttribute('content', "Un ebook bíblico para personas que desean comprender temas que despiertan curiosidad, reflexión y discernimiento espiritual.");
+    document.getElementById('bookCover').src = BOOK_COVER;
+    document.getElementById('bookCover').alt = '7 Misterios de la Biblia que Pocos Pueden Explicar';
+    document.getElementById('priceValue').textContent = PRICE_TEXT;
+    document.querySelectorAll('.hotmart-link').forEach(el => {
+      el.href = HOTMART_LINK;
+    });
+  </script>
+</body>
+</html>
